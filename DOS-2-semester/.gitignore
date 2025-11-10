@@ -1,0 +1,12 @@
+*.COM
+*.MAP
+*.OBJ
+*.OBJ
+*.LST
+<<<<<<< Updated upstream
+=======
+*.exe
+*.log
+*.dmp
+/cross-hacking/patcher/obj
+>>>>>>> Stashed changes
